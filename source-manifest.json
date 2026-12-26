@@ -1,0 +1,275 @@
+{
+  "private_source_archive_sha256": "dc058c5b03dbb54b4f856792692710f09c189eb54ff806eb06cd715d8187078b",
+  "files": {
+    "reference/civilization/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "origin": "reference/civilization/__init__.py",
+      "exact": true
+    },
+    "reference/civilization/api.py": {
+      "sha256": "0bb1d8e3b13b42bf60a59adaa6a93e34aeb36b2e3f7fa5c1883b4c00319ae7fd",
+      "origin": "reference/civilization/api.py",
+      "exact": true
+    },
+    "reference/civilization/benchmark.py": {
+      "sha256": "b22174a321c4c67b27cf7b176d2cbe066e97dbe451b1f463e096da207d93939d",
+      "origin": "reference/civilization/benchmark.py",
+      "exact": true
+    },
+    "reference/civilization/cli.py": {
+      "sha256": "e5f17fc74331a78d798b8f20a7d389163e99b99d4b02e42a1d8ae08ff9e8874a",
+      "origin": "reference/civilization/cli.py",
+      "exact": true
+    },
+    "reference/civilization/curriculum.py": {
+      "sha256": "c8eff4abde945bced8ffb38afc6f6ecb8670904d1286c5329f85e50809089392",
+      "origin": "reference/civilization/curriculum.py",
+      "exact": true
+    },
+    "reference/civilization/dual.py": {
+      "sha256": "267abfa5769e1ca1719426902272cefb5f3760bb0fe33628ba00e477fab7930d",
+      "origin": "reference/civilization/dual.py",
+      "exact": true
+    },
+    "reference/civilization/env.py": {
+      "sha256": "5bce9c46d533c930b0b52e1bcd15be4a8ff0583cc75b6b4285118f9f08405931",
+      "origin": "reference/civilization/env.py",
+      "exact": true
+    },
+    "reference/civilization/federation.py": {
+      "sha256": "cf88a19196894dcf0b950ec1881af5a562c5e4959d240a053d0aecedc13aad7c",
+      "origin": "reference/civilization/federation.py",
+      "exact": true
+    },
+    "reference/civilization/federation_verify.py": {
+      "sha256": "def8f1eed4872073dce9b789e58a8c7a4d21749d3060c127540c7f7fd3d6badc",
+      "origin": "reference/civilization/federation_verify.py",
+      "exact": true
+    },
+    "reference/civilization/native.py": {
+      "sha256": "b23645fab13fd6ee50e245ec7b78bad164d168ffe6f7c2307002eee4ff4e2335",
+      "origin": "reference/civilization/native.py",
+      "exact": true
+    },
+    "reference/civilization/network_bench.py": {
+      "sha256": "64ee8e84554869a2366b64a450b71738aa66e5667738cb3aadc199a729557025",
+      "origin": "reference/civilization/network_bench.py",
+      "exact": true
+    },
+    "reference/civilization/network_recovery_bench.py": {
+      "sha256": "4c13fe14dd61d944066f928e5134ac047111695e1f3b0714b28335f10f721ab7",
+      "origin": "reference/civilization/network_recovery_bench.py",
+      "exact": true
+    },
+    "reference/civilization/oracle.py": {
+      "sha256": "29f774c402623118fdc397e37466837763b8e54b36837fa45de627f3231ef884",
+      "origin": "reference/civilization/oracle.py",
+      "exact": true
+    },
+    "reference/civilization/policy.py": {
+      "sha256": "f3e76fa09a8f0864abec8c5ac3251b74fcf74e2e7db368d0933b7f4f9faf8637",
+      "origin": "reference/civilization/policy.py",
+      "exact": true
+    },
+    "reference/civilization/verify.py": {
+      "sha256": "38a1dfe1018e41fc16928216d2135767e1ebcdfa7a954a50886bbb8ac29a49e3",
+      "origin": "reference/civilization/verify.py",
+      "exact": true
+    },
+    "reference/civilization/world.py": {
+      "sha256": "31c93eb258ef31f7f3bb6af9c3a16c341059df73566c85b5900fba7a4e492221",
+      "origin": "reference/civilization/world.py",
+      "exact": true
+    },
+    "reference/docs/PROTOCOL.md": {
+      "sha256": "cf66f3e275c26111fd0d3cde11be1922132d6abbbcedf0a6c89b992e62d9d18e",
+      "origin": "reference/docs/PROTOCOL.md",
+      "exact": true
+    },
+    "reference/docs/ROADMAP.md": {
+      "sha256": "f78b506367919b89d8495deb4e553b0b63e17cd1e1bcabb397560326092fcf24",
+      "origin": "reference/docs/ROADMAP.md",
+      "exact": true
+    },
+    "reference/lean/Market.lean": {
+      "sha256": "0ce4e7ecbf7202051135fc9cc1776cacfd61bc9099c8d978dac4df3bc789cf21",
+      "origin": "reference/lean/Market.lean",
+      "exact": true
+    },
+    "reference/lean/MarketCLI.lean": {
+      "sha256": "b06b8057710786e036701f703010c589d2781200df578b7b13079f9bb394be7e",
+      "origin": "reference/lean/MarketCLI.lean",
+      "exact": true
+    },
+    "reference/lean/Network.lean": {
+      "sha256": "58b50d6f865f3431d049cb1c9a0aed78760a8d3129903c158b52cd2ea03a329c",
+      "origin": "reference/lean/Network.lean",
+      "exact": true
+    },
+    "reference/lean/NetworkCLI.lean": {
+      "sha256": "fe86787760210d948c570f5dc6f5adbdef34237a196192a40791f78da01ff13f",
+      "origin": "reference/lean/NetworkCLI.lean",
+      "exact": true
+    },
+    "reference/lean/ProofAudit.lean": {
+      "sha256": "e4bdef5f12a8c33ea85de335a6e8cb6940eb66888a3395561f84c30225f0c2dd",
+      "origin": "reference/lean/ProofAudit.lean",
+      "exact": true
+    },
+    "reference/lean/SHA256.lean": {
+      "sha256": "3fac9e8f4b1f461005cc2be74a5f42c4951b804091fee71f1479d9e7b3b899ca",
+      "origin": "reference/lean/SHA256.lean",
+      "exact": true
+    },
+    "reference/lean/Verifier.lean": {
+      "sha256": "50950b6252de912008045805345a58fbf212cc922463d4321b8f9e2a47999c59",
+      "origin": "reference/lean/Verifier.lean",
+      "exact": true
+    },
+    "reference/tests/test_api.py": {
+      "sha256": "0bacd42abcfbee933bde3c0fe2496e302983061cd32c2d378b6c91efcf7b9cce",
+      "origin": "reference/tests/test_api.py",
+      "exact": true
+    },
+    "reference/tests/test_compiler.py": {
+      "sha256": "ceea951651eae6cb81a65df591e950e1b8eb7483e694d27ba27434503050c8f6",
+      "origin": "reference/tests/test_compiler.py",
+      "exact": true
+    },
+    "reference/tests/test_core.py": {
+      "sha256": "d68d08da0782deb9391a2cbfbdbcb1b70bcbbdde5f547a1f1458ec4591dad49e",
+      "origin": "reference/tests/test_core.py",
+      "exact": true
+    },
+    "reference/tests/test_env.py": {
+      "sha256": "58c648752c67b8bc0b6323bd0c27fea2a3b5783910de175490c0d5ec52fd56f4",
+      "origin": "reference/tests/test_env.py",
+      "exact": true
+    },
+    "reference/tests/test_federation.py": {
+      "sha256": "1340983b989537239bfe140a8de17bc971abd8d12a52c3eb40fa19b7b171cac5",
+      "origin": "reference/tests/test_federation.py",
+      "exact": true
+    },
+    "reference/tests/test_hard.py": {
+      "sha256": "5046e79e2ae7b76d6b0f90966ec90c5393d113c557b6e20bdbd70071e5bb03e6",
+      "origin": "reference/tests/test_hard.py",
+      "exact": true
+    },
+    "reference/third-party/LEAN-LICENSE.txt": {
+      "sha256": "8b28515ffffc5c0fe2807d8ae3735b00b324d9b7ce807dd63ff6ac8922fbce7e",
+      "origin": "reference/third-party/LEAN-LICENSE.txt",
+      "exact": true
+    },
+    "reference/third-party/LEAN-LICENSES.txt": {
+      "sha256": "7a26b58fa2b7867bf6b19ef7555b8ccfa4fd8ec737f0d64da3bd1d06e14f5e18",
+      "origin": "reference/third-party/LEAN-LICENSES.txt",
+      "exact": true
+    },
+    "reference/build_native.py": {
+      "sha256": "f50dd7d72f0d3f7a36661aed1a54c742f4547b6f8e6ef10e5a903e874e5f1c58",
+      "origin": "reference/build_native.py",
+      "exact": true
+    },
+    "reference/run_demo.py": {
+      "sha256": "3b8483fd2e7ad3d45f0a8617c17b2e0812440b3f02dddb8471c7ef41d9b8bad0",
+      "origin": "reference/run_demo.py",
+      "exact": true
+    },
+    "reference/LICENSE": {
+      "sha256": "2dd0bc5f907a2bb6b17f05ec259a2d65b958d54aa8dca763c303c12b90fab54f",
+      "origin": "reference/LICENSE",
+      "exact": true
+    },
+    "reference/NOTICE.md": {
+      "sha256": "72055bf144122589b28d5d024ca9b7b51c8cd5237f6b5b13b613d1f000843280",
+      "origin": "reference/NOTICE.md",
+      "exact": true
+    },
+    "reference/README.md": {
+      "sha256": "e8240918cdfdfedb39263dab8b4f6f215af5b6b9f6bf0ba6c5f9879c2536be68",
+      "origin": "reference/README.md",
+      "exact": true
+    },
+    "native/core.h": {
+      "sha256": "2cd7e60a93522f76f9cea3899556024d1834a13f0d728b6490cb63d66ba68b2b",
+      "origin": "native/core.h",
+      "exact": true
+    },
+    "native/scheduler_core.h": {
+      "sha256": "c942dcad032a5d49b2a6e5788f8c6783c6675d7aa81d8c8be4a1ff21d30d3346",
+      "origin": "native/scheduler_core.h",
+      "exact": true
+    },
+    "native/residual_core.h": {
+      "sha256": "9a3045478b7164425845d31a50343451ad83cf76c6458abae3c4ee224b6df671",
+      "origin": "native/residual_core.h",
+      "exact": true
+    },
+    "native/worldforge_residual.h": {
+      "sha256": "6410b2dcefd31d359f0fcfc94d1def4d5efb469bcba7cef31ee8c2f41f884d5f",
+      "origin": "native/worldforge_residual.h",
+      "exact": true
+    },
+    "native/worldforge_residual.ini": {
+      "sha256": "a0b53ebf4020da4790802bd5375a79430298792a87189bdfa87d4d61b3972c15",
+      "origin": "native/worldforge_residual.ini",
+      "exact": true
+    },
+    "native/residual_testlib.c": {
+      "sha256": "cd05e3420ac28dfe5d3e00b2ede24fc460334e3b2dc05821ae20370cdbe79647",
+      "origin": "native/residual_testlib.c",
+      "exact": true
+    },
+    "native/scheduler_testlib.c": {
+      "sha256": "a50612017af25caf5af73b902008ee0a5b5cf97694944e5d455eacfb645d3b5b",
+      "origin": "native/scheduler_testlib.c",
+      "exact": true
+    },
+    "native/testlib.c": {
+      "sha256": "ab8530cdb3c22ba3807ac973a4bae193933e46d946c9642748dd854394821ef8",
+      "origin": "native/testlib.c",
+      "exact": true
+    },
+    "scripts/evaluate.py": {
+      "sha256": "ace342f18d8fd3d316e41c5f8af36d2eaeb7d46aba99134849b43b82d8da2b68",
+      "origin": "scripts/evaluate.py",
+      "exact": true
+    },
+    "scripts/evaluate_scheduler.py": {
+      "sha256": "1fd63225342085240a63e29dd7a40b1c7aad22e977d365ba8dca8cf2e1189fca",
+      "origin": "scripts/evaluate_scheduler.py",
+      "exact": true
+    },
+    "scripts/scheduler_baseline.py": {
+      "sha256": "30509fd00f0fbc37370f2f5e720748101cd96a9c5711aafce9ffeda9548218f0",
+      "origin": "scripts/scheduler_baseline.py",
+      "exact": true
+    },
+    "tests/test_residual.py": {
+      "sha256": "fd6b17d1c34825e59aff829d74848bd0de9d03125bdf9f161eafe67def899868",
+      "origin": "tests/test_residual.py",
+      "exact": true
+    },
+    "tests/test_scheduler.py": {
+      "sha256": "3b4fa3fb950a724ebd83a99a205af3ddc99890b16cadbd515975a1863229eda7",
+      "origin": "tests/test_scheduler.py",
+      "exact": true
+    },
+    "tests/scheduler_support.py": {
+      "sha256": "9fc14f29bf809bde015adf5bfd4226c79292032967956bcbc16fc94b0151beea",
+      "origin": "tests/scheduler_support.py",
+      "exact": true
+    },
+    "tests/test_support.py": {
+      "sha256": "828045b12d28d94fb785c8a3af205d29f92ea330f7c8ea405cb3ffa6ab4a1c4a",
+      "origin": "tests/test_support.py",
+      "exact": true
+    },
+    "scripts/cases.py": {
+      "sha256": "435e588a45c0a89be8251e8ace2dba3eaad0e9237580f506ce13a6fa3cb23b55",
+      "origin": "scripts/cases.py::vals (scope-reduced)",
+      "exact": false
+    }
+  }
+}

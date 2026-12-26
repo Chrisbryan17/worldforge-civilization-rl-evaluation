@@ -1,0 +1,6 @@
+# Ownership and provenance
+WorldForge Civilization Compiler is an additive, synthetic research implementation produced for Christopher Bryan.
+The evaluation-only license applies to the original project implementation and documentation in civilization/, tests/, docs/, build_native.py, run_demo.py, README.md and the original Lean checker source in lean/ (excluding third-party material), only to the extent rights are held by Christopher Bryan. Synthetic receipts are evidence, not third-party data; no claim is made over facts or generated data not protectable by law.
+The unchanged baseline and Phase 3 compatibility archives retain their original notices and licenses; no upstream change or public release is made by this package.
+Lean 4.19.0 and its runtime/dependencies are third-party software. A separate optional prebuilt Linux verifier archive retains the Lean distribution LICENSE and LICENSES notices. No rights in Lean or its dependencies are asserted by the project license. Build toolchain: https://github.com/leanprover/lean4/releases/tag/v4.19.0.
+All worlds, counterparties, settlement policies and instruments are fictional mathematical simulations. No real financial systems, private company data, real credentials, third-party model calls, or actual economic activity are used.

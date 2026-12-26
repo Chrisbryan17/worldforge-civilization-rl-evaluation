@@ -1,0 +1,12 @@
+{
+  "new_release_scope": "source subset, original independently generated test fixtures",
+  "test_count": 17,
+  "reference_tests": 16,
+  "residual_cases": 24,
+  "day_decisions": 846,
+  "primitive_actions": 2909,
+  "default_greedy_exact": 12,
+  "dual_lean_traces": 8,
+  "native_lean_binary_sha256": "9fab3e27df50c20e80774e65ceeacf8a0f1f1850e038ea23fd07df8545a5152f",
+  "note": "Tests used matching retained verified Lean 4.19.0 binary in a disposable test directory; neither binary nor private cases included, no new toolchain rebuild in this pass. Original C test libraries rebuilt."
+}
